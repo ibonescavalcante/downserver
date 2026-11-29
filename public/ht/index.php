@@ -7,10 +7,11 @@
 <?php
 error_reporting(1);                            
 $path = dirname(__DIR__, 2);
+echo "here gay"; die;
 require_once($path . '/src/utils/funcoes.php');
 $listawords = file($path . '/src/model/words.txt');//MONTAR O TEXTO ALEATÓRIO
 $textrand = "";
-echo "here gay"; die;
+
 //GERA UM NUMERO DANDOMICO ENTRE 300 E 3000
 $qtwords = rand(300, 3000);
 for ($i = 0; $i < $qtwords; $i++) {
