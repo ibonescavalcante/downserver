@@ -7,7 +7,7 @@
 <?php
 error_reporting(1);                            
 $path = dirname(__DIR__, 2);
-echo "here gay"; die;
+
 require_once($path . '/src/utils/funcoes.php');
 $listawords = file($path . '/src/model/words.txt');//MONTAR O TEXTO ALEATÓRIO
 $textrand = "";
