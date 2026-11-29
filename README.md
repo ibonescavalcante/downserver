@@ -124,3 +124,5 @@ git fetch ; git merge  origin/implement-dimas-26102026 -m"18092026"
 
  ERROR
  hta -> variavel
+VERIFICA SE OS VOLUMES ESTAO CRIADOS 
+docker inspect skynet-nginx --format '{{range .Mounts}}{{println .Source "=>" .Destination}}{{end}}'
